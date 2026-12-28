@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title and page.url != "/" %}{{ title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ description or site.description }}">
+  <meta name="author" content="{{ site.title }}">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f141c" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="{{ page.url | absoluteUrl(site.url) }}">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ title or site.title }}">
+  <meta property="og:description" content="{{ description or site.description }}">
+  <meta property="og:type" content="{% if layout == 'post.njk' %}article{% else %}website{% endif %}">
+  <meta property="og:url" content="{{ page.url | absoluteUrl(site.url) }}">
+  <meta property="og:image" content="{{ '/assets/img/brian-pozar.jpg' | absoluteUrl(site.url) }}">
+  <meta name="twitter:card" content="summary">
+  {%- for link in site.links %}
+  <link rel="me" href="{{ link.url }}">
+  {%- endfor %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Brian Pozar</a>
+      <nav aria-label="Main">
+        <a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
+        <a href="/resume/"{% if page.url == "/resume/" %} aria-current="page"{% endif %}>Resume</a>
+        {%- if collections.posts.length %}
+        <a href="/writing/"{% if "/writing/" in page.url %} aria-current="page"{% endif %}>Writing</a>
+        {%- endif %}
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <p>&copy; {{ build.year }} Brian Pozar · {{ site.location }}</p>
+      <ul>
+        {%- for link in site.links %}
+        <li><a href="{{ link.url }}" rel="me noopener">{{ link.name }}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

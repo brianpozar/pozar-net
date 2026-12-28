@@ -1,0 +1,13 @@
+{
+  "title": "Brian Pozar",
+  "url": "https://www.pozar.net",
+  "description": "Technology and operations executive, commercial pilot and flight instructor.",
+  "headline": "Technology & operations executive. Commercial pilot & flight instructor.",
+  "location": "California's Central Valley",
+  "links": [
+    { "name": "LinkedIn", "url": "https://linkedin.com/in/brianpozar" },
+    { "name": "GitHub", "url": "https://github.com/brianpozar" },
+    { "name": "Instagram", "url": "https://instagram.com/brianpozar" },
+    { "name": "Facebook", "url": "https://facebook.com/brianpozar" }
+  ]
+}

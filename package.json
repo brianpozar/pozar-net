@@ -1,0 +1,14 @@
+{
+  "name": "pozar-net",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Brian Pozar's personal website",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0"
+  }
+}
