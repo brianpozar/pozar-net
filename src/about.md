@@ -1,13 +1,13 @@
 ---
 layout: base.njk
 title: About
-description: Brian Pozar's background in technology, supply chain and sales operations, plus flying, woodworking and going deep on things.
+description: Brian Pozar's background in technology, supply chain and sales operations.
 permalink: /about/
 ---
 <div class="shell narrow page">
 <header class="page-head">
 <p class="eyebrow">About</p>
-<h1>Systems that work, and a habit of going deep</h1>
+<h1>Systems that work</h1>
 </header>
 <div class="prose">
 
@@ -26,27 +26,11 @@ and systems engineering.
 
 <h2 id="flying">Flying</h2>
 
-I first flew solo in an airplane at 16. Today I hold a commercial pilot certificate and an FAA
-flight instructor certificate with an instrument rating. Flying isn't just
-a hobby. It's shaped how I think. Decision-making under pressure, situational
-awareness, knowing when you have enough information to act and when you don't:
-those habits don't stay in the cockpit.
+I hold a commercial pilot certificate and an FAA flight instructor certificate with an
+instrument rating. Flying has shaped how I think: decision-making under pressure, situational
+awareness, and knowing when you have enough information to act and when you don't.
 
-<h2 id="deep">Going deep</h2>
-
-The other thing you should know about me is that I go deep on things. Not
-casually-interested deep. Obsessively, research-everything, talk-to-everyone,
-build-a-spreadsheet deep. I picked up guitar at 14 and spent years getting
-genuinely good at it before passing my collection of guitars and amps to my son,
-who picked it up at 15 and hasn't put it down. During COVID I got into woodworking
-and built out a proper shop; I've since built furniture that lives in my home. I've gone deep on watches, on tools and equipment, and yes, even on simple purchases
-like frying pans. If something is worth doing, it's worth
-understanding completely.
-
-<h2 id="site">This site</h2>
-
-This site is where you'll find my professional background, along with a little about
-what I do when I'm not working.
+<h2 id="contact">Contact</h2>
 
 I'm based in California's Central Valley and open to new connections. The best place
 to reach me is [LinkedIn](https://linkedin.com/in/brianpozar).

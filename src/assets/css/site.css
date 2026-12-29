@@ -120,13 +120,13 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .facts dd { margin: 0; font: 400 1.15rem/1.3 var(--serif); }
 @media (min-width: 48rem) { .facts dl { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; padding-block: 2.5rem; } }
 
-/* Three threads */
+/* Work and flying cards */
 .threads { display: grid; gap: 2.5rem; padding-block: clamp(3rem, 8vw, 5.5rem); }
 .threads article { border-top: 1px solid var(--line); padding-top: 1.5rem; display: flex; flex-direction: column; }
 .threads h2 { font-size: 1.6rem; margin-bottom: 0.75rem; }
 .threads p:not(.eyebrow) { color: var(--muted); }
 .threads .more { margin-top: auto; }
-@media (min-width: 48rem) { .threads { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3rem; } }
+@media (min-width: 48rem) { .threads { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; } }
 
 .more { font-weight: 500; font-size: 0.95rem; text-decoration: none; align-self: flex-start; }
 .more::after { content: " \2192"; color: var(--accent); }
