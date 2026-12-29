@@ -22,7 +22,7 @@ I've led eight M&A integrations, built data warehouses, deployed ERP and CRM
 systems, implemented complex IT infrastructure, managed freight and inventory at scale,
 and spent months in Germany untangling the aftermath of an acquisition. I hold an MBA
 with Distinction from Fresno State and certifications in project management, networking,
-and systems engineering. However, none of that is the most interesting thing about me.
+and systems engineering.
 
 <h2 id="flying">Flying</h2>
 
@@ -39,9 +39,8 @@ casually-interested deep. Obsessively, research-everything, talk-to-everyone,
 build-a-spreadsheet deep. I picked up guitar at 14 and spent years getting
 genuinely good at it before passing my collection of guitars and amps to my son,
 who picked it up at 15 and hasn't put it down. During COVID I got into woodworking
-and built out a proper shop; I've since built furniture that lives in my home. I've
-gone deep on watches, on fragrances, on tools and equipment, and yes, even on simple
-purchases like refrigerators and frying pans. If something is worth doing, it's worth
+and built out a proper shop; I've since built furniture that lives in my home. I've gone deep on watches, on tools and equipment, and yes, even on simple purchases
+like frying pans. If something is worth doing, it's worth
 understanding completely.
 
 <h2 id="site">This site</h2>
