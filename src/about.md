@@ -46,11 +46,8 @@ understanding completely.
 
 <h2 id="site">This site</h2>
 
-This site is where I share what I've learned. You'll find my professional background
-here, but also long-form posts on flying, woodworking, gear, and whatever else I'm
-currently too far down the rabbit hole on. I write the kind of guide I wish I'd had
-at the start: the one that skips the surface-level advice and gets to what actually
-matters.
+This site is where you'll find my professional background, along with a little about
+what I do when I'm not working.
 
 I'm based in California's Central Valley and open to new connections. The best place
 to reach me is [LinkedIn](https://linkedin.com/in/brianpozar).

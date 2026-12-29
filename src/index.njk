@@ -37,7 +37,7 @@ permalink: /
   <article>
     <p class="eyebrow">01 &mdash; Work</p>
     <h2>Systems, supply chain and sales</h2>
-    <p>From building IT infrastructure from the ground up, through supply chain leadership during one of the most turbulent periods in global logistics, to AI and data inside a sales organization.</p>
+    <p>From building IT infrastructure from the ground up, through supply chain leadership during one of the most turbulent periods in global logistics, to hands-on AI engineering inside a sales organization.</p>
     <a class="more" href="/resume/">See the resume</a>
   </article>
   <article>
@@ -53,24 +53,6 @@ permalink: /
     <a class="more" href="/about/#deep">Down the rabbit hole</a>
   </article>
 </section>
-
-{%- if collections.posts.length %}
-<section class="shell latest">
-  <div class="section-head">
-    <h2>Latest writing</h2>
-    <a class="more" href="/writing/">All posts</a>
-  </div>
-  <ul class="post-list">
-    {%- for post in collections.posts | batch(3) | first %}
-    <li>
-      <time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time>
-      <a href="{{ post.url }}">{{ post.data.title }}</a>
-      {%- if post.data.description %}<p>{{ post.data.description }}</p>{% endif %}
-    </li>
-    {%- endfor %}
-  </ul>
-</section>
-{%- endif %}
 
 <section class="shell connect">
   <h2>Open to new connections</h2>
