@@ -200,3 +200,15 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   .timeline > li { break-inside: avoid; padding-bottom: 0.9rem; }
   a { text-decoration: none; }
 }
+
+/* Case studies */
+.case { border-top: 1px solid var(--line); padding-top: 2.25rem; margin-top: 3rem; }
+.case h2 { font-size: clamp(1.6rem, 4vw, 2rem); margin-bottom: 1.5rem; }
+.case dl { margin: 0; }
+.case dt { font: 500 0.75rem/1.4 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.4rem; }
+.case dd { margin: 0 0 1.5rem; font-size: 1.0625rem; line-height: 1.7; }
+.case dd ul { margin: 0.75rem 0 0; padding-left: 1.1rem; color: var(--muted); }
+.case dd li { margin-bottom: 0.35rem; }
+
+/* Draft markers: facts to confirm before publishing. Remove with the markers. */
+mark.check { background: #ffe58a; color: #16202f; padding: 0 0.2em; border-radius: 0.2em; cursor: help; }

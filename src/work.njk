@@ -1,0 +1,63 @@
+---
+layout: base.njk
+title: Selected work
+description: Three case studies from Brian Pozar's work in supply chain, retail data and AI-assisted engineering.
+permalink: /work/
+---
+<div class="shell narrow page">
+  <header class="page-head">
+    <p class="eyebrow">Selected work</p>
+    <h1>Three problems, and what I did about them</h1>
+    <p class="lede">The resume lists results. These are the stories behind three of them.</p>
+  </header>
+
+  <article class="case">
+    <p class="eyebrow">Supply chain · <mark class="check" title="Check: what year was this?">year?</mark></p>
+    <h2>Rescuing a failed plant consolidation</h2>
+    <dl>
+      <dt>Challenge</dt>
+      <dd>A plant consolidation had gone wrong. Material flow and production broke down, fill rates at a key retail account fell to 15%, and the business with that account was at imminent risk. I was asked to step in.</dd>
+      <dt>Action</dt>
+      <dd>I assembled a taskforce and an action plan to get material and production moving again. The root problem was that three facilities were planning from different numbers, so we aligned planning data, priorities, purchasing and production scheduling across all three, and tied two ERP systems and their planning engines to a single forecast.</dd>
+      <dt>Result</dt>
+      <dd>Product was back on the customer's shelves within two weeks, and fill rates returned from 15% to 98%.</dd>
+      <dt>What I took from it</dt>
+      <dd><mark class="check" title="Check: is this the lesson you would draw? Replace with your own words if not.">Effort was never the problem. Every plant was working hard against its own plan. Recovery started when everyone was working from the same one.</mark></dd>
+    </dl>
+  </article>
+
+  <article class="case">
+    <p class="eyebrow">Data engineering · 2026</p>
+    <h2>Turning retailer data into a number leadership could act on</h2>
+    <dl>
+      <dt>Challenge</dt>
+      <dd>We sell through two major home-improvement retailers. Their store-level sales and inventory data lived in the retailers' own systems, and the usual way to get at it is to pay for third-party middleware. Without it, nobody could say which items were selling, or sitting out of stock, in which stores.</dd>
+      <dt>Action</dt>
+      <dd>I built direct integrations with both retailers' reporting systems, one a web API and the other an analytics database, and pulled about 88 GB of history into our data warehouse. On top of that I built sell-through dashboards for the sales team: a store map, run rate, an executive view and a data quality view. I added a daily weather feed by county, so sales and out-of-stocks can be read against rainfall.</dd>
+      <dt>Result</dt>
+      <dd>Reporting by item, store and day, with no middleware to license. The first use was to put a price on out-of-stocks: at least $488K in estimated lost sales over 33 weeks, about $769K a year. Only 43% of out-of-stock days could be given a dollar value, so the real figure is higher. An operational complaint became a sized revenue opportunity.</dd>
+    </dl>
+  </article>
+
+  <article class="case">
+    <p class="eyebrow">AI engineering · 2024 to today</p>
+    <h2>One director, working with AI coding agents</h2>
+    <dl>
+      <dt>Challenge</dt>
+      <dd><mark class="check" title="Check: is 'without a development team' accurate for your current role?">My role sits inside Sales, with a long list of things worth building and no development team to build them.</mark> The traditional route is a business case, a budget and a vendor for each one, which means most never start.</dd>
+      <dt>Action</dt>
+      <dd>I work as a one-person engineering team that directs AI coding agents. I define the problem, the design and the checks; the agents write and test the code; I review the work and make the calls. A few rules keep it trustworthy:
+        <ul>
+          <li>Every project keeps a written handover, so work carries cleanly from one session to the next.</li>
+          <li>One change at a time, each recorded with what changed and why.</li>
+          <li>Nothing counts as done until it has been checked against real data or opened in the real tool.</li>
+          <li>Analysis reads production data and never writes to it. Credentials and confidential data stay out of the code.</li>
+        </ul>
+      </dd>
+      <dt>Result</dt>
+      <dd>The retail data platform above, a weather feed, a model of what drives sales, the dashboards Sales leadership runs its initiatives on, a Salesforce audit and modernization plan, and a prototype app that designs a home drainage system. Each was delivered without a separate development program.</dd>
+      <dt>Why it matters for a leader</dt>
+      <dd>Because I build with these tools every day, my view of what AI can do for a business comes from delivered work, and so do my priorities.</dd>
+    </dl>
+  </article>
+</div>
