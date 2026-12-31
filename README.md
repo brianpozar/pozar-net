@@ -19,7 +19,6 @@ Then open <http://localhost:8080>. The page reloads as you save changes.
 | To change | Edit |
 | --- | --- |
 | Home page | `src/index.njk` |
-| About page | `src/about.md` |
 | Resume | `src/resume.njk` |
 | Social links, site description | `src/_data/site.json` |
 | Colors, fonts, layout | `src/assets/css/site.css` |
