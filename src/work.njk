@@ -1,14 +1,14 @@
 ---
 layout: base.njk
 title: Selected work
-description: Four case studies from Brian Pozar's work in supply chain, retail data and AI-assisted engineering.
+description: Five case studies from Brian Pozar's work in supply chain, retail data and AI-assisted engineering.
 permalink: /work/
 ---
 <div class="shell narrow page">
   <header class="page-head">
     <p class="eyebrow">Selected work</p>
-    <h1>Four problems, and what I did about them</h1>
-    <p class="lede">The resume lists results. These are the stories behind four of them.</p>
+    <h1>Five problems, and what I did about them</h1>
+    <p class="lede">The resume lists results. These are the stories behind five of them.</p>
   </header>
 
   <article class="case">
@@ -42,14 +42,14 @@ permalink: /work/
       <dt>Challenge</dt>
       <dd>Sales reporting had grown into many separate reports, and preparing for a customer meeting meant pulling figures from several of them by hand. Leaders and the field team had no single place to see the business, and no consistent document to put in front of a customer.</dd>
       <dt>Action</dt>
-      <dd>I designed and built two companion tools on the same data.
+      <dd>I set the priorities with Sales and Customer Service leaders, then designed and built two companion tools on the same data: one for the people who run the business, one for the people who sit across the table from customers.
         <ul>
-          <li><strong>Sales HQ</strong> is the internal one: 19 pages of interactive dashboards for sales leadership and the field team, from a company overview and a month-end tracking page down to region, district and account. Each page opens on the signed-in person's own territory, and its tiles drill into the detail behind them.</li>
-          <li><strong>Customer360</strong> is the customer-facing one: a branded, printable account review a district sales manager generates for one customer and takes to the meeting. Twelve pages cover what the customer buys and how that is trending, delivery service, open orders, room to grow against the local market, and shared plans, plus an internal briefing page that stays with the manager.</li>
+          <li><strong>An internal sales reporting hub:</strong> 19 pages of interactive dashboards for sales leadership and the field team, from a company overview and a month-end tracking page down to region, district and account. Each page opens on the signed-in person's own territory, and its tiles drill into the detail behind them.</li>
+          <li><strong>A customer account review:</strong> a branded, printable document a district sales manager generates for one customer and takes to the meeting. Twelve pages cover what the customer buys and how that is trending, delivery service, open orders, room to grow against the local market, and shared plans, plus an internal briefing page that stays with the manager.</li>
         </ul>
-        Neither was built by hand. Programs written with an AI coding agent generate the Tableau workbooks, and companion checks validate every build, so each version is reproducible. I set the design and the business rules and tested each build; that took about 140 builds for Sales HQ and 95 for Customer360. When early loads were slow, I cut the main sales data source from 264 fields to 46 and split Sales HQ into eight linked workbooks.</dd>
+        Neither was built by hand. Programs written with an AI coding agent generate the Tableau workbooks, and companion checks validate every build, so each version is reproducible. I set the design and the business rules and tested each build; that took about 140 builds for the reporting hub and 95 for the account review. When early loads were slow, I cut the main sales data source from 264 fields to 46 and split the hub into eight linked workbooks.</dd>
       <dt>Where it stands</dt>
-      <dd>Both are in final testing and will be introduced to the sales organization in early 2027. Sales HQ is designed to replace a number of older reports as the single home for sales reporting. Results will follow the launch.</dd>
+      <dd>Both are in final testing and will be introduced to the sales organization in early 2027. The hub is designed to replace a number of older reports as the single home for sales reporting. Results will follow the launch.</dd>
     </dl>
   </article>
 
@@ -67,13 +67,26 @@ permalink: /work/
   </article>
 
   <article class="case">
+    <p class="eyebrow">Leadership · 2018 to 2024</p>
+    <h2>Building a logistics team, and getting four functions onto one plan</h2>
+    <dl>
+      <dt>Challenge</dt>
+      <dd>I moved from IT into supply chain, responsible for $50M in inventory, $50M in material purchases and $30M in freight. Logistics was outsourced to a third-party provider, and Sales, Supply Chain, Operations and Finance each planned from their own view of demand.</dd>
+      <dt>Action</dt>
+      <dd>I replaced the outside provider with an in-house logistics department of 11, with coordinators in each factory and warehouse and a lead in China. I led 4 direct reports, 16 indirect, and 30 more in a matrix organization. To get the functions working from the same numbers, I implemented a Sales, Inventory, and Operations Planning process that put Sales, Supply Chain, Operations and Finance on one plan.</dd>
+      <dt>Result</dt>
+      <dd>With the team in place we ran the annual freight tender directly with carriers and cut outbound freight spend by more than 20%, about $2M a year. Through the COVID supply chain crisis, the same working relationship with Sales produced price increases that held target margins while container costs rose more than 1,000%.</dd>
+    </dl>
+  </article>
+
+  <article class="case">
     <p class="eyebrow">Supply chain · 2021</p>
     <h2>Rescuing a failed plant consolidation</h2>
     <dl>
       <dt>Challenge</dt>
       <dd>A plant consolidation had gone wrong. Material flow and production broke down, fill rates at a key retail account fell to 15%, and the business with that account was at imminent risk. I was asked to step in.</dd>
       <dt>Action</dt>
-      <dd>I assembled a taskforce and an action plan to get material and production moving again. The root problem was that three facilities were planning from different numbers, so we aligned planning data, priorities, purchasing and production scheduling across all three, and tied two ERP systems and their planning engines to a single forecast.</dd>
+      <dd>I assembled a taskforce across the three facilities and an action plan to get material and production moving again. The root problem was that three facilities were planning from different numbers, so we aligned planning data, priorities, purchasing and production scheduling across all three, and tied two ERP systems and their planning engines to a single forecast.</dd>
       <dt>Result</dt>
       <dd>Product was back on the customer's shelves within two weeks, and fill rates returned from 15% to 98%.</dd>
       <dt>What I took from it</dt>
