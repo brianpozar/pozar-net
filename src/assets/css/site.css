@@ -209,3 +209,21 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .case dd { margin: 0 0 1.5rem; font-size: 1.0625rem; line-height: 1.7; }
 .case dd ul { margin: 0.75rem 0 0; padding-left: 1.1rem; color: var(--muted); }
 .case dd li { margin-bottom: 0.35rem; }
+
+/* App pages: screenshots and page links */
+.app .page-head { margin-bottom: 1.75rem; }
+.shots { display: grid; gap: 1.25rem; margin: 0 0 1rem; grid-template-columns: 1fr 1fr; align-items: start; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; border: 1px solid var(--line); border-radius: 0.6rem; }
+.shots figcaption { margin-top: 0.6rem; font-size: 0.95rem; color: var(--muted); }
+.shots-note { margin: 0 0 2.5rem; font-size: 0.9rem; color: var(--muted); }
+.prose .shots { grid-template-columns: minmax(0, 26rem); margin-bottom: 2rem; }
+@media (min-width: 44rem) {
+  .shots { gap: 1.75rem; }
+  .shots.three { grid-template-columns: repeat(3, 1fr); }
+  .shots.phones { grid-template-columns: repeat(4, 1fr); }
+}
+.app-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; padding: 0; list-style: none; }
+@media print { .shots, .shots-note { display: none; } }
+.connect.apps { border-top: 0; }
+.connect.apps ul { flex-direction: column; gap: 0.4rem; color: var(--muted); }
