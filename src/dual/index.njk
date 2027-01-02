@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: Dual
-description: Dual is an iPhone and iPad app for flight instructors and their students, built by Brian Pozar with an AI coding agent.
+description: Dual is an iPhone and iPad app for flight instructors and their students, built by Brian Pozar with AI coding agents.
 permalink: /dual/
 ---
 <div class="page app">
@@ -46,9 +46,8 @@ permalink: /dual/
     <p>The quiz and study content was drafted with AI and is under review by a flight instructor. It is a study aid and does not replace the current FAA publications and regulations.</p>
 
     <h2>How it was built</h2>
-    <p>I built Dual with an AI coding agent, Claude Code. I set the requirements in plain language and tested every build on my own iPhone and iPad. The agent wrote the Swift code, the build scripts and the tests, and ran the app in the iOS Simulator to check its own work.</p>
+    <p>I built Dual with AI coding agents. I set the requirements in plain language and tested every build on my own iPhone and iPad. The agents wrote the Swift code, the build scripts and the tests, and ran the app in the iOS Simulator to check their own work.</p>
     <ul>
-      <li><strong>Timeline:</strong> first commit on December 5, 2026, and the first TestFlight build two weeks later, on December 19. About four weeks and 115 commits to date.</li>
       <li><strong>Technology:</strong> Swift and SwiftUI on iOS 26, using only Apple's frameworks: Core Data with CloudKit for storage, syncing and sharing, PencilKit, PDFKit, and Apple's on-device language model. There is no third-party code and no backend.</li>
       <li><strong>Size:</strong> 33 Swift source files of about 8,900 lines, with 70 automated tests.</li>
       <li><strong>Content pipeline:</strong> about 2,600 lines of build scripts turn FAA publications into the app's content. They cut and compress pages, locate passages, lay out regulations from the federal regulations data, and check every quoted sentence against its source page on each build.</li>

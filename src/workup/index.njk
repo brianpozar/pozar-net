@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: WorkUp
-description: WorkUp is a strength-training app for iPhone, iPad, Mac and Apple Watch, built by Brian Pozar with an AI coding agent. It is currently private.
+description: WorkUp is a strength-training app for iPhone, iPad, Mac and Apple Watch, built by Brian Pozar with AI coding agents. It is currently private.
 permalink: /workup/
 ---
 <div class="page app">
@@ -43,13 +43,12 @@ permalink: /workup/
     </ul>
 
     <h2>How it was built</h2>
-    <p>I built WorkUp with an AI coding agent, Claude Code. I set the direction, made the product decisions and tested on my own devices at the gym. The agent wrote the code, ran the tests, and built and installed each version.</p>
+    <p>I built WorkUp with AI coding agents. I set the direction, made the product decisions and tested on my own devices at the gym. The agents wrote the code, ran the tests, and built and installed each version.</p>
     <ul>
-      <li><strong>Timeline:</strong> development started on December 25, 2026. The figures below are from January 1, 2027, about a week later, after 313 commits.</li>
       <li><strong>Size:</strong> 215 Swift files of about 50,000 lines, including tests.</li>
       <li><strong>Tests:</strong> about 700 automated tests, all passing.</li>
       <li><strong>Technology:</strong> Swift and SwiftUI throughout, with SwiftData and CloudKit for storage and iCloud sync, HealthKit, Live Activities, WidgetKit, App Intents and WatchConnectivity. Five targets: the app, widgets, the watch app, watch widgets and tests.</li>
-      <li><strong>Method:</strong> the agent delegated larger features to helper agents working in parallel on separate copies of the code, then merged their work. Two independent design reviews from other AI models were used along the way, and a written project brief records every decision.</li>
+      <li><strong>Method:</strong> the lead agent delegated larger features to helper agents working in parallel on separate copies of the code, then merged their work. Two independent design reviews from other AI models were used along the way, and a written project brief records every decision.</li>
     </ul>
     </div>
   </div>

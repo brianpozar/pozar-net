@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: WordUp
-description: WordUp is an iPhone and iPad app that shows a word, quote, saying or fact worth knowing each day, built by Brian Pozar with an AI coding agent.
+description: WordUp is an iPhone and iPad app that shows a word, quote, saying or fact worth knowing each day, built by Brian Pozar with AI coding agents.
 permalink: /wordup/
 ---
 <div class="page app">
@@ -48,9 +48,9 @@ permalink: /wordup/
       <figure><a href="/assets/img/wordup/08-widget-home-screen.jpg"><img src="/assets/img/wordup/08-widget-home-screen.jpg" alt="The WordUp widget on the Home Screen showing a writing rule, with star and next buttons" width="700" height="470" loading="lazy"></a><figcaption>The Home Screen widget, with buttons to favorite an item or move to the next one.</figcaption></figure>
     </div>
     <h2>How it was built</h2>
-    <p>I started WordUp in January 2026. Most of the current app was built in late December 2026 with an AI coding agent, Claude Code. I set the direction, made the product decisions and tested each build on real devices. The agent wrote the code and the tests.</p>
+    <p>I built WordUp with AI coding agents. I set the direction, made the product decisions and tested each build on real devices. The agents wrote the code and the tests.</p>
     <ul>
-      <li><strong>Process:</strong> two independent code reviews by different AI models were combined into a five-phase plan. Each phase was built on its own branch, unit-tested, checked by running the app in the iOS Simulator, installed on real devices for me to try, and merged through a pull request only after I approved it. That work came to 36 commits and 15 merged pull requests in four days.</li>
+      <li><strong>Process:</strong> two independent code reviews by different AI models were combined into a five-phase plan. Each phase was built on its own branch, unit-tested, checked by running the app in the iOS Simulator, installed on real devices for me to try, and merged through a pull request only after I approved it.</li>
       <li><strong>Technology:</strong> Swift and SwiftUI, using only Apple's frameworks, including WidgetKit, App Intents, notifications, Spotlight search and iCloud. There are no third-party dependencies.</li>
       <li><strong>Structure:</strong> the app, a widget extension and a shared core framework, with unit-test and interface-test targets.</li>
       <li><strong>Size:</strong> 78 Swift files, with about 11,400 lines of app, core and widget code and 125 unit tests.</li>
