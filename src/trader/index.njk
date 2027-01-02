@@ -1,0 +1,52 @@
+---
+layout: base.njk
+title: Trader
+description: Trader is a personal stock research tool built by Brian Pozar with an AI coding agent. It is currently private.
+permalink: /trader/
+---
+<div class="page app">
+  <div class="shell narrow">
+  <header class="page-head">
+    <p class="eyebrow">Web app · currently private</p>
+    <h1>Trader</h1>
+    <p class="lede">A personal stock research tool.</p>
+  </header>
+  </div>
+
+  <div class="shell">
+    <div class="shots">
+    <figure><a href="/assets/img/trader/01-screener.jpg"><img src="/assets/img/trader/01-screener.jpg" alt="The screener table listing stocks with price, score, pass and fail checks and relative strength" width="1140" height="691"></a><figcaption>The screener, which scores each stock on fundamentals and chart signals.</figcaption></figure>
+    <figure><a href="/assets/img/trader/02-chart-pattern.jpg"><img src="/assets/img/trader/02-chart-pattern.jpg" alt="A daily price chart with moving averages, breakout and pullback markers and a detected double bottom level" width="880" height="430"></a><figcaption>A chart with moving averages, signals and a detected pattern drawn on it.</figcaption></figure>
+    </div>
+    <p class="shots-note">Shown in paper-trading mode with public market data. Select a screenshot to see it full size. This is a personal project and nothing here is investment advice.</p>
+  </div>
+
+  <div class="shell narrow">
+    <div class="prose">
+    <p>Trader is a research and decision-support tool I built for my own use. It runs on a Mac and is used from a browser. It screens stocks, shows the reasoning behind each score, and proposes orders that I approve or reject one at a time.</p>
+    <p><strong>Status:</strong> currently private, in personal use. It is not a product or a service.</p>
+
+    <h2>Features</h2>
+    <ul>
+      <li>A screener that scores a universe of large and mid-sized companies on growth fundamentals and technical indicators, including moving averages, MACD, RSI and relative strength.</li>
+      <li>A market-health gauge that sets how defensive the tool is.</li>
+      <li>Chart-pattern detection, such as cup with handle, double bottom, and head and shoulders, drawn on the chart so each one can be judged by eye.</li>
+      <li>A score card for each stock that states every check in words.</li>
+      <li>Approval-gated orders. The tool proposes an entry, a size and a stop from risk rules, and nothing is sent without a click. Paper trading is the default mode.</li>
+      <li>A backtester that reuses the same signal and risk code as the live tool.</li>
+    </ul>
+    <div class="shots">
+      <figure><a href="/assets/img/trader/03-scorecard.jpg"><img src="/assets/img/trader/03-scorecard.jpg" alt="A score card listing each check with a pass or fail mark and a one-line explanation" width="338" height="354" loading="lazy"></a><figcaption>The score card explains each check.</figcaption></figure>
+    </div>
+
+    <h2>How it was built</h2>
+    <p>I built Trader in conversation with an AI coding agent, Claude Code. I set the direction, made the design choices and approved each plan. The agent wrote the code and the tests, checked the pages in a browser, and committed only when asked. I kept credentials and all real-money actions in my own hands.</p>
+    <ul>
+      <li><strong>Technology:</strong> a Python backend using FastAPI, pandas and SQLite, and a front end in plain HTML, CSS and JavaScript with no build step.</li>
+      <li><strong>Size:</strong> about 12,000 lines of Python, of which about 2,800 are tests.</li>
+      <li><strong>Tests:</strong> 146 automated tests.</li>
+      <li><strong>Timeline:</strong> first commit on December 4, 2026.</li>
+    </ul>
+    </div>
+  </div>
+</div>
