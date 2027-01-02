@@ -1,0 +1,56 @@
+---
+layout: base.njk
+title: WorkUp
+description: WorkUp is a strength-training app for iPhone, iPad, Mac and Apple Watch, built by Brian Pozar with an AI coding agent. It is currently private.
+permalink: /workup/
+---
+<div class="page app">
+  <div class="shell narrow">
+  <header class="page-head">
+    <p class="eyebrow">iPhone, iPad, Mac and Apple Watch app · currently private</p>
+    <h1>WorkUp</h1>
+    <p class="lede">A strength-training log and program designer.</p>
+  </header>
+  </div>
+
+  <div class="shell">
+    <div class="shots phones">
+    <figure><a href="/assets/img/workup/01-iphone-logging.jpg"><img src="/assets/img/workup/01-iphone-logging.jpg" alt="Logging a deadlift workout on iPhone, with a rest timer, last week's sets and the suggested weight and reps for the next set" width="700" height="1522"></a><figcaption>Logging a set, with the suggested weight and reps and a rest timer.</figcaption></figure>
+    <figure><a href="/assets/img/workup/02-iphone-home.jpg"><img src="/assets/img/workup/02-iphone-home.jpg" alt="The Home screen showing the next workout, workouts done this week and a weekly streak" width="700" height="1522"></a><figcaption>Home, with the next workout and the week so far.</figcaption></figure>
+    <figure><a href="/assets/img/workup/03-iphone-week-against-plan.jpg"><img src="/assets/img/workup/03-iphone-week-against-plan.jpg" alt="A front and back muscle figure shaded by the sets done this week, with progress rings for sets, exercises and muscles" width="700" height="1522"></a><figcaption>The week against the plan, by muscle.</figcaption></figure>
+    <figure><a href="/assets/img/workup/09-iphone-logging-dark.jpg"><img src="/assets/img/workup/09-iphone-logging-dark.jpg" alt="The workout logging screen in dark mode" width="700" height="1522"></a><figcaption>Dark mode.</figcaption></figure>
+    </div>
+    <div class="shots">
+    <figure><a href="/assets/img/workup/05-ipad-program-designer.jpg"><img src="/assets/img/workup/05-ipad-program-designer.jpg" alt="The program designer on iPad, with a six-day week laid out on one board and weekly sets per muscle alongside" width="1500" height="1125" loading="lazy"></a><figcaption>The program designer on iPad, with the whole week on one board.</figcaption></figure>
+    <figure><a href="/assets/img/workup/06-ipad-analysis-muscles.jpg"><img src="/assets/img/workup/06-ipad-analysis-muscles.jpg" alt="The analysis view on iPad, with a bar chart of sets per muscle for the week" width="1500" height="1125" loading="lazy"></a><figcaption>Analysis on iPad, with sets per muscle for the week.</figcaption></figure>
+    </div>
+    <p class="shots-note">Shown on an iPhone and an iPad with made-up sample data. Select a screenshot to see it full size.</p>
+  </div>
+
+  <div class="shell narrow">
+    <div class="prose">
+    <p>WorkUp is a personal strength-training app. It logs workouts offline on the iPhone and suggests the weight and reps for each set from the last session. On iPad and Mac it adds a program designer that shows the whole week at a glance, and training analysis.</p>
+    <p><strong>Status:</strong> currently private, in personal and family use. It is not on the App Store.</p>
+
+    <h2>Features</h2>
+    <ul>
+      <li>Set logging that works fully offline, with automatic progression: one more rep each time, then a small step up in weight, fitted to the exact weights each gym's equipment offers.</li>
+      <li>A program designer with the whole week on one board: drag exercises between days, build supersets, set rep ranges per set, and see weekly sets per muscle against a target. Two programs can be compared side by side.</li>
+      <li>An Apple Watch app that can run a workout with the phone or on its own, plus watch complications, Home Screen and Lock Screen widgets, and a Lock Screen Live Activity for logging a set with a rest timer.</li>
+      <li>Apple Health integration for heart rate and calories, iCloud sync across devices, and Siri and Shortcuts actions.</li>
+      <li>A library of about 1,370 exercises with written instructions, and analysis views for records, history and volume per muscle.</li>
+      <li>A read-only connection built into the Mac app that lets an AI assistant on the same Mac answer questions from the training history. It is off by default and stays on the Mac.</li>
+    </ul>
+
+    <h2>How it was built</h2>
+    <p>I built WorkUp with an AI coding agent, Claude Code. I set the direction, made the product decisions and tested on my own devices at the gym. The agent wrote the code, ran the tests, and built and installed each version.</p>
+    <ul>
+      <li><strong>Timeline:</strong> development started on December 25, 2026. The figures below are from January 1, 2027, about a week later, after 313 commits.</li>
+      <li><strong>Size:</strong> 215 Swift files of about 50,000 lines, including tests.</li>
+      <li><strong>Tests:</strong> about 700 automated tests, all passing.</li>
+      <li><strong>Technology:</strong> Swift and SwiftUI throughout, with SwiftData and CloudKit for storage and iCloud sync, HealthKit, Live Activities, WidgetKit, App Intents and WatchConnectivity. Five targets: the app, widgets, the watch app, watch widgets and tests.</li>
+      <li><strong>Method:</strong> the agent delegated larger features to helper agents working in parallel on separate copies of the code, then merged their work. Two independent design reviews from other AI models were used along the way, and a written project brief records every decision.</li>
+    </ul>
+    </div>
+  </div>
+</div>
