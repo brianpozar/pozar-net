@@ -15,12 +15,12 @@ permalink: /dual/
 
   <div class="shell">
     <div class="shots three">
-    <figure><a href="/assets/img/dual/2-student-page.jpg"><img src="/assets/img/dual/2-student-page.jpg" alt="One student's page with subject areas, flight notes, milestones, experience, endorsements and to-dos" width="1000" height="1194"></a><figcaption>One student's record: subject areas, flight notes, milestones, experience, endorsements and to-dos.</figcaption></figure>
-    <figure><a href="/assets/img/dual/3-maneuvers-ratings.jpg"><img src="/assets/img/dual/3-maneuvers-ratings.jpg" alt="Maneuver tasks, each with a five-star rating" width="1000" height="1133"></a><figcaption>Each task is rated out of five stars.</figcaption></figure>
-    <figure><a href="/assets/img/dual/5-student-view.jpg"><img src="/assets/img/dual/5-student-view.jpg" alt="The student's view with new ratings from the instructor and a list of topics to study next" width="1000" height="1470"></a><figcaption>The student's side, with new ratings from the instructor and what to study next.</figcaption></figure>
-    <figure><a href="/assets/img/dual/1-roster.jpg"><img src="/assets/img/dual/1-roster.jpg" alt="Dual's instructor screen listing four sample students with progress rings" width="1000" height="612"></a><figcaption>The instructor's list of students, with progress toward the certificate.</figcaption></figure>
-    <figure><a href="/assets/img/dual/4-reading.jpg"><img src="/assets/img/dual/4-reading.jpg" alt="A page of the FAA Airplane Flying Handbook with the assigned passage marked and key sentences highlighted" width="1000" height="1462"></a><figcaption>An FAA handbook page, with the passage to read marked and key sentences highlighted.</figcaption></figure>
-    <figure><a href="/assets/img/dual/6-quiz.jpg"><img src="/assets/img/dual/6-quiz.jpg" alt="A multiple-choice quiz question answered correctly" width="1000" height="796"></a><figcaption>A quiz question for the topic.</figcaption></figure>
+    <figure><a href="/assets/img/dual/2-student-page.jpg"><img src="/assets/img/dual/2-student-page.jpg" alt="One student's page with what to study next, flight notes, and tasks grouped by subject with star ratings" width="1000" height="1378"></a><figcaption>One student's page: every task by subject, with its rating and how much has been studied.</figcaption></figure>
+    <figure><a href="/assets/img/dual/3-task-page.jpg"><img src="/assets/img/dual/3-task-page.jpg" alt="The Steep Turns task page with its rating, an overview, and study items marked Covered or Work On" width="1000" height="1392"></a><figcaption>A task's page: the rating, an overview of the reading, and each item to study.</figcaption></figure>
+    <figure><a href="/assets/img/dual/5-student-view.jpg"><img src="/assets/img/dual/5-student-view.jpg" alt="The student's first screen with new ratings, progress toward the next milestone, a study streak and what to study next" width="1000" height="1378"></a><figcaption>The student's side: new ratings, progress toward the next milestone, and what to study next.</figcaption></figure>
+    <figure><a href="/assets/img/dual/1-roster.jpg"><img src="/assets/img/dual/1-roster.jpg" alt="Dual's instructor screen listing four sample students with progress rings" width="1000" height="608"></a><figcaption>The instructor's list of students, with progress toward the certificate.</figcaption></figure>
+    <figure><a href="/assets/img/dual/4-reading.jpg"><img src="/assets/img/dual/4-reading.jpg" alt="A page of the FAA Airplane Flying Handbook with the assigned passage marked and key sentences highlighted" width="1000" height="1490"></a><figcaption>An FAA handbook page, with the passage to read marked and key sentences highlighted.</figcaption></figure>
+    <figure><a href="/assets/img/dual/6-quiz.jpg"><img src="/assets/img/dual/6-quiz.jpg" alt="A multiple-choice quiz question answered correctly" width="1000" height="798"></a><figcaption>A quiz question for a study item.</figcaption></figure>
     </div>
     <p class="shots-note">Shown on an iPad mini with the app's built-in sample students. Select a screenshot to see it full size.</p>
   </div>
@@ -33,14 +33,18 @@ permalink: /dual/
     <h2>Features</h2>
     <ul>
       <li>Tracks each student's progress toward a certificate, task by task, from the FAA's Airman Certification Standards.</li>
-      <li>Five-star ratings for every task, with what to work on next shown to the student.</li>
+      <li>Five-star ratings for every task, with what was off and what to work on shown to the student.</li>
+      <li>One page for each task, with its reading, questions, flashcards, summary and notes together.</li>
+      <li>Study next, which takes the student to the next item to read. Nothing is locked, so tasks can be studied in any order.</li>
       <li>Shared with the student through iCloud. The student sees ratings, notes and messages on their own iPhone or iPad.</li>
       <li>Five programs: private pilot, instrument rating, commercial, multi-engine add-on and airline transport pilot, for airplanes.</li>
-      <li>Study by topic, with the FAA handbook, AIM and advisory circular pages for each item. The passage to read is marked and the key sentences are highlighted.</li>
+      <li>FAA handbook, AIM and advisory circular pages for each item. The passage to read is marked and the key sentences are highlighted.</li>
       <li>Regulations outlined with a plain-language line above the FAA's own text.</li>
-      <li>Quizzes for each topic, flashcards, memory aids and AI-generated summaries, each tied to a quoted FAA sentence.</li>
+      <li>Quiz questions, flashcards, memory aids and AI-generated summaries, each tied to a quoted FAA sentence.</li>
       <li>Highlighting, underlining and handwriting on the pages, synced across the reader's own devices.</li>
-      <li>A checkride overview, experience checklists, endorsements with the FAA's sample wording, and oral exam questions with answers.</li>
+      <li>Progress toward the next milestone, study and flying streaks, points and badges. The instructor decides when a milestone is reached.</li>
+      <li>A mock oral view for the instructor, with questions and answers for each task and a mark for each item covered.</li>
+      <li>A checkride overview, experience checklists, and endorsements with the FAA's sample wording.</li>
       <li>No account and no server. Records are kept on the device and in the user's own iCloud account.</li>
     </ul>
     <p>The quiz and study content was drafted with AI and is under review by a flight instructor. It is a study aid and does not replace the current FAA publications and regulations.</p>
@@ -49,7 +53,7 @@ permalink: /dual/
     <p>I built Dual with AI coding agents. I set the requirements in plain language and tested every build on my own iPhone and iPad. The agents wrote the Swift code, the build scripts and the tests, and ran the app in the iOS Simulator to check their own work.</p>
     <ul>
       <li><strong>Technology:</strong> Swift and SwiftUI on iOS 26, using only Apple's frameworks: Core Data with CloudKit for storage, syncing and sharing, PencilKit, PDFKit, and Apple's on-device language model. There is no third-party code and no backend.</li>
-      <li><strong>Size:</strong> 33 Swift source files of about 8,900 lines, with 70 automated tests.</li>
+      <li><strong>Size:</strong> 36 Swift source files of about 9,800 lines, with 78 automated tests.</li>
       <li><strong>Content pipeline:</strong> about 2,600 lines of build scripts turn FAA publications into the app's content. They cut and compress pages, locate passages, lay out regulations from the federal regulations data, and check every quoted sentence against its source page on each build.</li>
       <li><strong>Content:</strong> five certification standards, roughly 5,000 study passages, 2,200 flashcards and 285 regulations outlined in plain language.</li>
       <li><strong>Quality control:</strong> bulk content was drafted by AI agents working in parallel, audited by separate reviewer agents and by automated checks, and then reviewed and corrected by me. A written project record of every decision keeps the work consistent from one session to the next.</li>
